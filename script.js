@@ -1,3 +1,4 @@
+
 let cameraBtn = document.getElementById("cameraBtn");
 let uploadBtn = document.getElementById("uploadBtn");
 
@@ -5,7 +6,7 @@ let imageInput = document.getElementById("imageInput");
 let widthRange = document.getElementById("widthRange");
 let brightnessRange = document.getElementById("brightnessRange");
 let characterSelect = document.getElementById("characterSelect");
-
+let invertBtn = document.getElementById("invertBtn");
 
 let asciiText = document.getElementById("asciiText");
 let status = document.getElementById("status");
@@ -163,6 +164,7 @@ imageInput.addEventListener("change", function() {
     let image = new Image();
 
     image.onload = function() {
+        currentImage = image;
         convertToAscii(image);
         URL.revokeObjectURL(image.src);
     };
@@ -197,6 +199,15 @@ function convertToAscii(image) {
             let blue = pixels[pixel + 2];
 
             let brightness = red * 0.299 + green * 0.587 + blue * 0.114;
+
+            brightness += brightnessLevel;
+
+            if (inverted) {
+                brightness = 255 - brightness;
+            }
+
+            brightness = Math.max(0, Math.min(255, brightness));
+
             let charIndex = Math.floor(brightness / 256 * asciiCharacters.length);
 
             asciiArt += asciiCharacters[charIndex];
@@ -232,6 +243,7 @@ widthRange.addEventListener("input", function() {
         convertToAscii(currentImage);
     }
 });
+
 brightnessRange.addEventListener("input", function() {
     brightnessLevel = Number(brightnessRange.value);
 
@@ -239,8 +251,17 @@ brightnessRange.addEventListener("input", function() {
         convertToAscii(currentImage);
     }
 });
+
 characterSelect.addEventListener("change", function() {
     asciiCharacters = characterSelect.value;
+
+    if (currentImage) {
+        convertToAscii(currentImage);
+    }
+});
+
+invertBtn.addEventListener("click", function() {
+    inverted = !inverted;
 
     if (currentImage) {
         convertToAscii(currentImage);
@@ -250,6 +271,7 @@ characterSelect.addEventListener("change", function() {
 clearBtn.addEventListener("click", function() {
     stopCamera();
 
+    currentImage = null;
     asciiText.textContent = "SELECT AN IMAGE";
     status.textContent = "READY";
 
