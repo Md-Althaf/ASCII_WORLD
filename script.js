@@ -17,6 +17,10 @@ let cameraStatus = document.getElementById("cameraStatus");
 let cameraPlaceholder = document.getElementById("cameraPlaceholder");
 
 let asciiCharacters = "@#W$9876543210?!abc;:+=-,._ ";
+let asciiWidth = 120;
+let brightnessLevel = 0;
+let currentImage = null;
+let inverted = false;
 
 let cameraStream = null;
 let cameraRunning = false;
