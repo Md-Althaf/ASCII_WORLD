@@ -2,6 +2,10 @@ let cameraBtn = document.getElementById("cameraBtn");
 let uploadBtn = document.getElementById("uploadBtn");
 
 let imageInput = document.getElementById("imageInput");
+let widthRange = document.getElementById("widthRange");
+let brightnessRange = document.getElementById("brightnessRange");
+let characterSelect = document.getElementById("characterSelect");
+
 
 let asciiText = document.getElementById("asciiText");
 let status = document.getElementById("status");
@@ -219,6 +223,28 @@ downloadBtn.addEventListener("click", function() {
     link.click();
 
     URL.revokeObjectURL(link.href);
+});
+
+widthRange.addEventListener("input", function() {
+    asciiWidth = Number(widthRange.value);
+
+    if (currentImage) {
+        convertToAscii(currentImage);
+    }
+});
+brightnessRange.addEventListener("input", function() {
+    brightnessLevel = Number(brightnessRange.value);
+
+    if (currentImage) {
+        convertToAscii(currentImage);
+    }
+});
+characterSelect.addEventListener("change", function() {
+    asciiCharacters = characterSelect.value;
+
+    if (currentImage) {
+        convertToAscii(currentImage);
+    }
 });
 
 clearBtn.addEventListener("click", function() {
