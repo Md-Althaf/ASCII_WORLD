@@ -263,6 +263,46 @@ footer {
     padding-top: 12px;
 }
 
+/* camera and ascii layout */
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+nav,
+.controls,
+.info,
+footer {
+    grid-column: 1 / 3;
+}
+
+.camera-area {
+    grid-column: 1;
+    margin-bottom: 0;
+}
+
+.screen {
+    grid-column: 2;
+    min-width: 0;
+}
+
+.camera-screen {
+    height: 400px;
+}
+
+#asciiScreen {
+    height: 400px;
+    min-height: 400px;
+    overflow: auto;
+}
+
+#asciiText {
+    width: max-content;
+}
+
+    
 
     .info {
         gap: 12px;
