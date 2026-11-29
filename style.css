@@ -138,14 +138,7 @@ footer {
     font-size: 10px;
 }
 
-@media (max-width: 600px) {
-    #asciiText {
-        font-size: 5px;
-        line-height: 5px;
-    }
-}
 
-/* new settings */
 
 .ascii-settings {
     display: flex;
@@ -206,18 +199,6 @@ footer {
     font-size: 10px;
 }
 
-@media (max-width: 600px) {
-    .ascii-settings {
-        gap: 15px;
-    }
-
-    .ascii-settings input {
-        width: 120px;
-    }
-}
-
-/* small design changes */
-
 header {
     border-bottom: 1px solid #222;
     padding-bottom: 12px;
@@ -247,56 +228,32 @@ button.active {
     padding-bottom: 8px;
 }
 
-.camera-screen {
-    border: 1px solid #222;
-}
-
-#asciiScreen {
-    background: #080808;
-    border: 1px solid #222;
-    padding: 10px;
-}
-
-footer {
-    border-top: 1px solid #222;
-    padding-top: 12px;
-}
-
-
-/* camera and ascii layout */
-
-main {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 12px;
-}
-
-nav,
-.controls,
-.info,
-footer {
-    grid-column: 1 / 3;
+.workspace {
+    display: flex;
+    gap: 15px;
 }
 
 .camera-area {
-    grid-column: 1;
+    flex: 1;
     margin-bottom: 0;
-    min-width: 0;
 }
 
 .screen {
-    grid-column: 2;
+    flex: 1;
     min-width: 0;
 }
 
 .camera-screen {
     height: 400px;
-    overflow: hidden;
+    border: 1px solid #222;
 }
 
 #asciiScreen {
     height: 400px;
     min-height: 400px;
+    background: #080808;
+    border: 1px solid #222;
+    padding: 10px;
     overflow: auto;
 }
 
@@ -304,5 +261,7 @@ footer {
     width: max-content;
 }
 
-
-
+footer {
+    border-top: 1px solid #222;
+    padding-top: 12px;
+}
