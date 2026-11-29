@@ -2,7 +2,6 @@
 <html>
 <head>
     <title>ASCII Studio</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -21,85 +20,79 @@
         </nav>
 
 
-        <section class="camera-area">
+       <div class="workspace">
+            <section class="camera-area">
 
-            <div class="section-title">
-                <span>CAMERA</span>
-                <span id="cameraStatus">OFFLINE</span>
-            </div>
-
-            <div class="camera-screen">
-
-                <video id="video" autoplay muted playsinline></video>
-
-                <div class="camera-placeholder" id="cameraPlaceholder">
-                    CAMERA PREVIEW
+                <div class="section-title">
+                    <span>CAMERA</span>
+                    <span id="cameraStatus">OFFLINE</span>
                 </div>
 
-            </div>
+                <div class="camera-screen">
+                    <video id="video" autoplay muted></video>
+                    <div class="camera-placeholder" id="cameraPlaceholder">
+                        CAMERA PREVIEW
+                    </div>
+                </div>
 
-            <div class="camera-controls">
-                <button id="startBtn">START</button>
-                <button id="stopBtn">STOP</button>
-            </div>
+                <div class="camera-controls">
+                    <button id="startBtn">START</button>
+                    <button id="stopBtn">STOP</button>
+                </div>
 
-        </section>
+            </section>
 
+            <section class="screen">
 
-        <section class="screen">
+                <div class="screen-top">
+                    <span>ASCII OUTPUT</span>
+                    <span id="status">READY</span>
+                </div>
 
-            <div class="screen-top">
-                <span>ASCII OUTPUT</span>
-                <span id="status">READY</span>
-            </div>
-
-            <div id="asciiScreen">
-
-                <pre id="asciiText"> 
+                <div id="asciiScreen">
+                    <pre id="asciiText"> 
        A S C I I
 
        S T U D I O
 
        SELECT AN IMAGE
-                </pre>
+                    </pre>
+                </div>
 
-            </div>
+                <div class="ascii-count">
+                    CHARACTERS: <span id="charCount">0</span>
+                </div>
 
-            <div class="ascii-count">
-                CHARACTERS: <span id="charCount">0</span>
-            </div>
+            </section>
+        </div>
 
-            <div class="ascii-settings">
+        <div class="ascii-settings">
+            <label>
+                WIDTH
+                <input type="range" id="widthRange" min="40" max="200" value="120">
+            </label>
+            <label>
+                BRIGHTNESS
+                <input type="range" id="brightnessRange" min="-100" max="100" value="0">
+            </label>
+            <label>
+                CHARACTERS
+                <select id="characterSelect">
+                    <option value="@#W$9876543210?!abc;:+=-,._ ">NORMAL</option>
+                    <option value="█▓▒░ ">BLOCKS</option>
+                    <option value=" .:-=+*#%@">SIMPLE</option>
+                    <option value="01">BINARY</option>
+                </select>
+            </label>
+        </div>
 
-                <label>
-                    WIDTH
-                    <input type="range" id="widthRange" min="40" max="200" value="120">
-                </label>
-                <label>
-                    BRIGHTNESS
-                    <input type="range" id="brightnessRange" min="-100" max="100" value="0">
-                </label>
-                <label>
-                    CHARACTERS
-                    <select id="characterSelect">
-                        <option value="@#W$9876543210?!abc;:+=-,._ ">NORMAL</option>
-                        <option value="█▓▒░ ">BLOCKS</option>
-                        <option value=" .:-=+*#%@">SIMPLE</option>
-                        <option value="01">BINARY</option>
-                    </select>
-                </label>
-
-            </div>
-
-            <div class="presets">
-                <span>PRESETS</span>
-                <button class="presetBtn" data-preset="normal">NORMAL</button>
-                <button class="presetBtn" data-preset="blocks">BLOCKS</button>
-                <button class="presetBtn" data-preset="simple">SIMPLE</button>
-                <button class="presetBtn" data-preset="binary">BINARY</button>
-            </div>
-
-        </section>
+        <div class="presets">
+            <span>PRESETS</span>
+            <button class="presetBtn" data-preset="normal">NORMAL</button>
+            <button class="presetBtn" data-preset="blocks">BLOCKS</button>
+            <button class="presetBtn" data-preset="simple">SIMPLE</button>
+            <button class="presetBtn" data-preset="binary">BINARY</button>
+        </div>
 
 
         <section class="controls">
