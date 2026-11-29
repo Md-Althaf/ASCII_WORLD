@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -65,27 +64,40 @@
                 </pre>
 
             </div>
+
+            <div class="ascii-count">
+                CHARACTERS: <span id="charCount">0</span>
+            </div>
+
             <div class="ascii-settings">
 
-    <label>
-        WIDTH
-        <input type="range" id="widthRange" min="40" max="200" value="120">
-    </label>
                 <label>
-    BRIGHTNESS
-    <input type="range" id="brightnessRange" min="-100" max="100" value="0">
-</label>
+                    WIDTH
+                    <input type="range" id="widthRange" min="40" max="200" value="120">
+                </label>
                 <label>
-    CHARACTERS
-    <select id="characterSelect">
-        <option value="@#W$9876543210?!abc;:+=-,._ ">NORMAL</option>
-        <option value="█▓▒░ ">BLOCKS</option>
-        <option value=" .:-=+*#%@">SIMPLE</option>
-        <option value="01">BINARY</option>
-    </select>
-</label>
+                    BRIGHTNESS
+                    <input type="range" id="brightnessRange" min="-100" max="100" value="0">
+                </label>
+                <label>
+                    CHARACTERS
+                    <select id="characterSelect">
+                        <option value="@#W$9876543210?!abc;:+=-,._ ">NORMAL</option>
+                        <option value="█▓▒░ ">BLOCKS</option>
+                        <option value=" .:-=+*#%@">SIMPLE</option>
+                        <option value="01">BINARY</option>
+                    </select>
+                </label>
 
-</div>
+            </div>
+
+            <div class="presets">
+                <span>PRESETS</span>
+                <button class="presetBtn" data-preset="normal">NORMAL</button>
+                <button class="presetBtn" data-preset="blocks">BLOCKS</button>
+                <button class="presetBtn" data-preset="simple">SIMPLE</button>
+                <button class="presetBtn" data-preset="binary">BINARY</button>
+            </div>
 
         </section>
 
@@ -98,18 +110,21 @@
 
             <input type="file" id="imageInput" accept="image/*">
 
-           <button id="downloadBtn">DOWNLOAD</button>
-<button id="copyBtn">COPY</button>
-<button id="clearBtn">CLEAR</button>
+            <button id="downloadBtn">DOWNLOAD</button>
+            <button id="copyBtn">COPY</button>
+            <button id="invertBtn">INVERT</button>
+            <button id="resetBtn">RESET SETTINGS</button>
+            <button id="clearBtn">CLEAR</button>
 
         </section>
-<section class="info">
 
-    <p>MODE: <span id="modeText">IMAGE</span></p>
-    <p>FORMAT: TEXT</p>
-    <p>VERSION: 1.0</p>
+        <section class="info">
 
-</section>
+            <p>MODE: <span id="modeText">IMAGE</span></p>
+            <p>FORMAT: TEXT</p>
+            <p>VERSION: 1.0</p>
+
+        </section>
 
         <footer>
             <p>ASCII STUDIO — MADE OF CHARACTERS</p>
@@ -121,4 +136,3 @@
 
 </body>
 </html>
-111
