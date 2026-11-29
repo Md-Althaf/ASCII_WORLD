@@ -215,6 +215,55 @@ footer {
         width: 120px;
     }
 
+
+
+/* small design changes */
+
+header {
+    border-bottom: 1px solid #222;
+    padding-bottom: 12px;
+}
+
+header h1 {
+    letter-spacing: 1px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+button, .upload {
+    border-color: #555;
+}
+
+button:hover, .upload:hover,
+button.active {
+    background: #ddd;
+    color: black;
+}
+
+.section-title,
+.screen-top {
+    border-bottom: 1px solid #222;
+    padding-bottom: 8px;
+}
+
+.camera-screen {
+    border: 1px solid #222;
+}
+
+#asciiScreen {
+    background: #080808;
+    border: 1px solid #222;
+    padding: 10px;
+}
+
+footer {
+    border-top: 1px solid #222;
+    padding-top: 12px;
+}
+
+
     .info {
         gap: 12px;
     }
