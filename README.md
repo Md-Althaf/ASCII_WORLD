@@ -43,10 +43,9 @@ selected character set.
 
 
 ## Why i made this ?
-I originaly made by first ascii project in python it just convert the
-thisng uplaode dimga eto the and sev tot xt fiel so ascii logic was
-easy fro me in js also
-and python that was way far behind frm this one actualy and i wanted
-to make soemthingscci so it is cool i wnated to mak ein in green blcik
-themeso i cna te the matrix liek style but
-due to the selcted granma challneg i amde this in blakc and white .
+I originally made my first ASCII project in Python—it just converted the
+thing, uploaded image to text and saved to a txt file, so ASCII logic
+was easy for me in JS also. And Python was way far behind from this one
+actually, and I wanted to make something ASCII so it is cool. I wanted
+to make it in a green black theme so I can get the Matrix-like style,
+but due to the selected grammar challenge I made this in black and white.
