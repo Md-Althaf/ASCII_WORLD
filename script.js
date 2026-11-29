@@ -58,7 +58,7 @@ startBtn.addEventListener("click", async function() {
         stopCamera();
 
         cameraStream = await navigator.mediaDevices.getUserMedia({
-            video: { facingMode: "user" },
+            video: true,
             audio: false
         });
 
